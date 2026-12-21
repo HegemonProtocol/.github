@@ -3,3 +3,5 @@
 # Hegemon
 
 Quantum-safe privacy protocol.
+
+[Hegemon Wallet privacy policy](https://github.com/HegemonProtocol/.github/blob/main/privacy/hegemon-wallet.md)
